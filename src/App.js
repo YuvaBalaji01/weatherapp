@@ -36,7 +36,9 @@ function App() {
     </div>
 
     
-    {data.name && (
+    {data.name ? 
+    
+     (
       <>
         <div className="main">
           <div className="location">
@@ -68,7 +70,43 @@ function App() {
           </div>
         </div>
       </>
-    )}
+    )
+    :
+    (
+    <>
+        <div className="main">
+          <div className="location">
+            <h1>City</h1>
+            <p className="condition-text">--</p>
+          </div>
+
+          <div className="temp">
+            <h1>--°C</h1>
+          </div>
+          
+          <div className="pressure-info">
+            <p>Pressure: -- hPa</p>
+          </div>
+        </div>
+
+        <div className="footer">
+          <div className="footer-item">
+            <span>Humidity</span>
+            <span>--%</span>
+          </div>
+          <div className="footer-item">
+            <span>Wind</span>
+            <span>-- m/s</span>
+          </div>
+          <div className="footer-item">
+            <span>Feels Like</span>
+            <span>--°C</span>
+          </div>
+        </div>
+      </>
+    )
+   
+    }
   </div>
 );
 }

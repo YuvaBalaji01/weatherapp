@@ -77,7 +77,7 @@ function App() {
         <div className="main">
           <div className="location">
             <h1>City</h1>
-            <p className="condition-text">--</p>
+            <p className="condition-text">Search City</p>
           </div>
 
           <div className="temp">
